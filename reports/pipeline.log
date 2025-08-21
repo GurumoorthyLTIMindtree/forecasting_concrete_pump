@@ -1,0 +1,214 @@
+2025-08-19 20:38:08,522 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 20:38:08,586 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-19 21:20:45,095 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 21:20:45,165 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-19 21:27:43,185 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 21:27:43,276 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-19 21:27:43,423 | INFO | label | Failure labels created successfully
+2025-08-19 21:35:43,357 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 21:35:43,425 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-19 21:54:11,431 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 21:54:11,501 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-19 22:00:06,007 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-19 22:00:06,066 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:06:07,141 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:06:07,205 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:06:07,205 | INFO | clean | Column reduction: 49 -> 24
+2025-08-20 04:07:05,405 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:07:05,503 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:07:05,505 | INFO | clean | Column reduction: 49 -> 24
+2025-08-20 04:09:34,706 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:09:34,778 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:09:34,778 | INFO | clean | Column reduction: 49 -> 24
+2025-08-20 04:12:57,571 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:12:57,657 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:12:57,657 | INFO | clean | Column reduction: 49 -> 24
+2025-08-20 04:13:22,638 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:13:22,711 | INFO | clean | Dropped constant cols: ['assetcode', 'AssetId', 'IMEI', 'AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:13:22,711 | INFO | clean | Column reduction: 49 -> 24
+2025-08-20 04:15:50,044 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:15:50,135 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:15:50,135 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:17:35,471 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:17:35,538 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:17:35,540 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:18:39,119 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:18:39,193 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:18:39,193 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:19:42,619 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:19:42,691 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:19:42,691 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:21:02,789 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:21:02,861 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:21:02,862 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:28:27,235 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:28:27,317 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:28:27,319 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:38:40,907 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:38:41,035 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:38:41,040 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:40:23,800 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:40:23,895 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:40:23,895 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:40:24,115 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 04:52:41,530 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:52:41,619 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:52:41,619 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:52:41,835 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 04:58:13,322 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:58:13,395 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:58:13,397 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:58:13,574 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 04:59:51,748 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 04:59:51,838 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 04:59:51,840 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 04:59:52,046 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:11:13,462 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:11:13,515 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:11:13,515 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:11:13,647 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:13:12,454 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:13:12,517 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:13:12,517 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:13:12,642 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:27:02,517 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:27:02,586 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:27:02,586 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:27:02,716 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:33:13,786 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:33:13,853 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:33:13,854 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:33:13,974 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:34:57,717 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:34:57,778 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:34:57,778 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:34:57,922 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:46:29,220 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:46:29,283 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:46:29,284 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:46:29,452 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 05:52:41,082 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 05:52:41,163 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 05:52:41,163 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 05:52:41,347 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 06:00:18,161 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:00:18,242 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:00:18,242 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 06:00:18,432 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 06:36:37,905 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:36:37,963 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:36:37,963 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 06:36:38,134 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 06:38:21,335 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:38:21,393 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:38:21,394 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 06:38:21,552 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 06:42:10,628 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:42:10,689 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:42:10,689 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 06:42:10,875 | WARNING | labeling | [WARNING] Column 'ErrorCode' not found after cleaning. Assigning all failure_label = 0
+2025-08-20 06:49:30,522 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:49:30,580 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:49:30,580 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 06:59:25,237 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 06:59:25,300 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 06:59:25,301 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:00:02,563 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:00:02,639 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:00:02,648 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:00:21,418 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:00:21,507 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:00:21,507 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:05:56,731 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:05:56,806 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:05:56,846 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:09:17,326 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:09:17,408 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:09:17,408 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:13:16,830 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:13:16,877 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:13:16,893 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:29:45,267 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:29:45,330 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:29:45,331 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 07:33:29,805 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 07:33:29,873 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 07:33:29,875 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:16:05,670 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:16:05,750 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:16:05,750 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:18:50,062 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:18:50,136 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:18:50,137 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:22:45,227 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:22:45,298 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:22:45,298 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:25:34,304 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:25:34,394 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:25:34,394 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:32:10,481 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:32:10,532 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:32:10,547 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:38:13,261 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:38:13,333 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:38:13,336 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:41:35,540 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:41:35,617 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:41:35,619 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:45:49,904 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:45:49,995 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:45:49,995 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:49:03,110 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:49:03,174 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:49:03,175 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 10:56:46,574 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 10:56:47,006 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 10:56:47,069 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 11:55:26,267 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 11:55:26,424 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 11:55:26,425 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 12:35:13,092 | INFO | clean | Dropped empty cols: ['SADateTime', 'Hour_Meter_Status', 'Vibration_Status', 'Speed', 'Distance_Travelled', 'Kalman_Filtered_Fuel_Level', 'Filled_Fuel_Level', 'Consumed_Fuel', 'Accumulated_Fuel_Consumption', 'Accumulated_Fuel_Filled', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code']
+2025-08-20 12:35:13,164 | INFO | clean | Dropped constant cols: ['AssetCode', 'AssetSubCategory', 'CompanyCode', 'EngineRunhrs', 'FuelType', 'MovementType', 'SoftwareVersion', 'RPM', 'Gateway', 'ICCID']
+2025-08-20 12:35:13,165 | INFO | clean | Column reduction: 58 -> 27
+2025-08-20 12:57:58,951 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 12:57:59,018 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 12:57:59,019 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 12:59:32,522 | INFO | clean | Dropped empty cols: ['SADateTime', 'Hour_Meter_Status', 'Vibration_Status', 'Speed', 'Distance_Travelled', 'Kalman_Filtered_Fuel_Level', 'Filled_Fuel_Level', 'Consumed_Fuel', 'Accumulated_Fuel_Consumption', 'Accumulated_Fuel_Filled', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code']
+2025-08-20 12:59:32,606 | INFO | clean | Dropped constant cols: ['AssetCode', 'AssetSubCategory', 'CompanyCode', 'EngineRunhrs', 'FuelType', 'MovementType', 'SoftwareVersion', 'RPM', 'Gateway', 'ICCID']
+2025-08-20 12:59:32,606 | INFO | clean | Column reduction: 58 -> 27
+2025-08-20 13:03:03,765 | INFO | clean | Dropped empty cols: ['SADateTime', 'Hour_Meter_Status', 'Vibration_Status', 'Speed', 'Distance_Travelled', 'Kalman_Filtered_Fuel_Level', 'Filled_Fuel_Level', 'Consumed_Fuel', 'Accumulated_Fuel_Consumption', 'Accumulated_Fuel_Filled', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code']
+2025-08-20 13:03:03,844 | INFO | clean | Dropped constant cols: ['AssetCode', 'AssetSubCategory', 'CompanyCode', 'EngineRunhrs', 'FuelType', 'MovementType', 'SoftwareVersion', 'RPM', 'Gateway', 'ICCID']
+2025-08-20 13:03:03,845 | INFO | clean | Column reduction: 58 -> 27
+2025-08-20 13:03:30,261 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 13:03:30,397 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 13:03:30,399 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 13:06:23,488 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 13:06:23,563 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 13:06:23,576 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 13:10:48,559 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 13:10:48,723 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 13:10:48,724 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 14:15:31,078 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 14:15:31,248 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 14:15:31,249 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 14:17:18,158 | INFO | clean | Dropped empty cols: ['SADateTime', 'Hour_Meter_Status', 'Vibration_Status', 'Speed', 'Distance_Travelled', 'Kalman_Filtered_Fuel_Level', 'Filled_Fuel_Level', 'Consumed_Fuel', 'Accumulated_Fuel_Consumption', 'Accumulated_Fuel_Filled', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code']
+2025-08-20 14:17:18,205 | INFO | clean | Dropped constant cols: ['AssetCode', 'AssetSubCategory', 'CompanyCode', 'EngineRunhrs', 'FuelType', 'MovementType', 'SoftwareVersion', 'RPM', 'Gateway', 'ICCID']
+2025-08-20 14:17:18,205 | INFO | clean | Column reduction: 58 -> 27
+2025-08-20 14:57:19,925 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 14:57:20,048 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 14:57:20,054 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 15:20:51,244 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 15:20:51,319 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 15:20:51,319 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 15:54:28,512 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 15:54:28,601 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 15:54:28,601 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 16:32:25,272 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 16:32:25,432 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 16:32:25,433 | INFO | clean | Column reduction: 49 -> 27
+2025-08-20 16:54:07,224 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-20 16:54:07,376 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-20 16:54:07,378 | INFO | clean | Column reduction: 49 -> 27
+2025-08-21 06:38:11,393 | INFO | clean | Dropped empty cols: ['ErrorCode', 'RVoltage', 'YVoltage', 'BVoltage', 'Mains_I1', 'Mains_I2', 'Mains_I3', 'Mains_Hz', 'Mains_PF', 'KiloWatt', 'Mains_KW_Hours', 'Error_Code', 'RecordModifyTimestamp']
+2025-08-21 06:38:11,497 | INFO | clean | Dropped constant cols: ['AssetSubCategory', 'CompanyCode', 'AssetCapacity', 'EngineRunhrs', 'FuelType', 'Gateway', 'MovementType', 'SoftwareVersion', 'InternalBatteryLevel']
+2025-08-21 06:38:11,506 | INFO | clean | Column reduction: 49 -> 27

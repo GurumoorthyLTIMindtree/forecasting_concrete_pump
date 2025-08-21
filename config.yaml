@@ -1,0 +1,33 @@
+project:
+  time_zone: "Asia/Kolkata"
+  primary_time_cols: ["InstanceOccuringDateTime", "GPSTimeStamp", "RTCTimeStamp", "NetworkTimeStamp"]
+  id_cols: ["assetcode", "AssetId", "IMEI"]
+
+paths:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  models_dir: "models"
+  reports_dir: "reports"
+
+cleaning:
+  drop_empty_threshold: 1.0  # drop column if 100% null
+  drop_constant: true        # drop if only 1 unique non-null value
+  forward_fill_cols: ["FuelLevel"]
+  interpolate_cols: ["Mains_KW_Hours"]
+
+features:
+  resample_rule: "5T"       # 5-minute grid
+  rolling_windows: [3, 6, 12] # in resampled steps
+
+labeling:
+  failure_label_col: "failure_within_24h"
+  failure_horizon_hours: 24
+  error_code_cols: ["ErrorCode", "Error_Code"]
+
+rul:
+  min_time_between_failures_h: 1
+
+forecasting:
+  daily_steps: 7

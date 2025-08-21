@@ -1,0 +1,40 @@
+Pipeline Summary: Data Ingestion to Report Generation
+
+1. Data Ingestion
+- Raw sensor data (oil pressure/temp, error codes, run hours, etc.) is loaded from CSV files.
+- Data is read into a pandas DataFrame for processing.
+
+2. Data Cleaning
+- Empty, constant, all-zero, and all-null columns are detected and dropped.
+- Missing values are imputed using forward fill, interpolation, or median/mode.
+- Uninformative columns are logged and reported.
+
+3. Feature Engineering
+- Rolling statistics (mean, std) and other derived features are created to capture trends and patterns.
+
+4. Labeling
+- Failure labels are generated based on error codes or other failure indicators.
+- If no failures are found, all samples are labeled as non-failure (0).
+
+5. Modeling
+- A machine learning model is trained to predict failures using the cleaned and engineered features.
+- Feature importance and SHAP values are computed for interpretability.
+
+6. RUL (Remaining Useful Life)
+- RUL is calculated for each asset, estimating the time left before failure.
+
+7. Forecasting
+- Time series forecasting (e.g., ARIMA) is used to predict future sensor values for key components.
+- Forecast plots are generated and included in the report.
+
+8. Visualization
+- Plots for feature importance, SHAP summary, time series, RUL distribution, and forecasts are created and saved.
+
+9. Alert Generation
+- Assets with RUL below a threshold (e.g., 24 hours) are flagged and saved to alerts.csv for maintenance action.
+
+10. Report Generation
+- An HTML report is generated, summarizing the pipeline results, embedding plots, and providing actionable alerts.
+- The report highlights uninformative columns, model insights, and at-risk assets for easy review.
+
+This pipeline enables predictive maintenance by identifying early warning signals, reducing unexpected downtime, and providing clear, actionable reports for decision-makers.
