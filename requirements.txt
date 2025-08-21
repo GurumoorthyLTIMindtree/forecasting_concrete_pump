@@ -9,3 +9,5 @@ matplotlib>=3.8
 joblib>=1.4
 python-dotenv>=1.0
 seaborn
+streamlit
+shap
